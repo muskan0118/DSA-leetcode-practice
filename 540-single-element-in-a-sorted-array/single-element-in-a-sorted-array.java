@@ -36,7 +36,7 @@ class Solution {
 
                 }else{
                     //even-->ans towards right
-                    start = mid + 1;
+                    start = mid + 2;
                 }
             }
             else if(prev==current && next != current){
@@ -46,7 +46,7 @@ class Solution {
                     start = mid+1;
                 }else{
                     //even-->ans is towards left
-                    end = mid - 1;
+                    end = mid - 2;
                 }
             }
             
