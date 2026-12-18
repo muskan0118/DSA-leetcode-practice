@@ -28,8 +28,7 @@ class Solution {
             if(prev!=current && next != current){
                 return current;
             }
-            
-            if(prev!=current && next == current) {
+            else if(prev!=current && next == current) {
                 int startIndex = mid;
                 if((startIndex&1)==1){
                     //odd--> ans is towards left
