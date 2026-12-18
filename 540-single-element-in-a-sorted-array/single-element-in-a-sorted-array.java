@@ -39,7 +39,7 @@ class Solution {
                     start = mid + 2;
                 }
             }
-            else {
+            else if(prev==current && next != current){
                 int endIndex = mid;
                 if((endIndex&1)==1){
                     //odd-->ans is in right
