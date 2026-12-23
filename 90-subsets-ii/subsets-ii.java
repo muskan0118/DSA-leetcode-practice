@@ -17,12 +17,16 @@ class Solution {
         subset.remove(subset.size()-1);
 
         //exclude
-        for(int i = index; i<nums.length; i++){
-            if(current==nums[i]){
-                index++;
-            }
+        while(index+1<nums.length && nums[index]==nums[index+1]){
+            index++;
         }
-        solve(nums,index,subset,ans);
+        solve(nums,index+1,subset,ans);
+        // for(int i = index; i<nums.length; i++){
+        //     if(current==nums[i]){
+        //         index++;
+        //     }
+        // }
+        // solve(nums,index,subset,ans);
         
     }
     public List<List<Integer>> subsetsWithDup(int[] nums) {
