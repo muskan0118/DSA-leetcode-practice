@@ -1,5 +1,8 @@
 class Solution {
     public void solve(int k, int n, int[] arr,int index, List<List<Integer>> ans,List<Integer> comb){
+        if(comb.size()>k){
+            return;
+        }
         if(n==0 && comb.size()==k){
             ans.add(new ArrayList<>(comb));
             return;
@@ -23,6 +26,7 @@ class Solution {
         List<List<Integer>> ans = new ArrayList<>();
         List<Integer> comb = new ArrayList<>();
         int index = 0;
+
         int[] arr = new int[9];
         for(int i = 0; i< arr.length; i++){
             arr[i] = i+1;
