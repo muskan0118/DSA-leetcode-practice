@@ -2,15 +2,17 @@ class Solution {
     public void solve(int index, String digits, List<String> ans, StringBuilder output,Map<String,String> map){
        
         if(index>=digits.length()){
-            String str = output.toString();
-            ans.add(str);
+            ans.add(output.toString());
             return;
         }
 
+        //becoz we have stored a string and digit returns a char we need to convert in a string
+        //therefore we use + ""
         String current = map.get(digits.charAt(index)+"");
 
         for(int i = 0; i<current.length(); i++){
             solve(index+1, digits, ans, output.append(current.charAt(i)), map);
+            //backtrack
             output.deleteCharAt(output.length()-1); 
         }
     }
